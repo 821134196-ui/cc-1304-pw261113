@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pointwise-delivery"
+version = "0.1.0"
+description = "Feedback-edge iterative group executor with a shared finite buffer and ownership-scoped background I/O"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "pointwise-delivery" }]
+
+[tool.setuptools.packages.find]
+include = ["pointwise_delivery*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"

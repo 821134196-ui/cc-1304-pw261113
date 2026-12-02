@@ -31,4 +31,7 @@ test-results/
 *.sqlite3-wal
 *.sqlite3-shm
 *.sqlite3-journal
+.pytest_cache/
+.coverage
+htmlcov/
 !*.traineddata.gz
